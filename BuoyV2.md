@@ -1,0 +1,1 @@
+This is the new Buoy ERC-20 for the old Buoy to be swapped into. The Buoy ERC-20 token will be the backbone of the entire platform, allowing you to interact with the liquidity mine and the governance proxy.
