@@ -25,3 +25,7 @@ Current Contract Addresses (liable to change)
     Liquidity Mine:
 
     address: 0x8c80c2823ACef3044CF085447D456Ad78473e06F
+
+    Faucet (only for testnet):
+
+    address: 0x829cE2f09B85280570187006a9BebEC9561947F7
