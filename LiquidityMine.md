@@ -1,6 +1,6 @@
 The liquidity mine is the contract which handles Buoy staking. Through the contract, you can provide liquidity in exchange for an xBuoy NFT which will keep track of your allocation and rewards. The liquidity mine currently has 3 different tiers of liquidity locking.
 
-**Useful functions **
+**Useful functions**
 
 `uniswapLiquidityDeposit`
 
