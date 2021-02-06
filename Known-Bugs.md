@@ -1,0 +1,1 @@
+1. GovernanceProxy - The functions for adding and removing tokens do not work as intended. Another implementation will be needed for these functions (both of which involve the exchange of large amounts of tokens which must be held externally to the pool)
