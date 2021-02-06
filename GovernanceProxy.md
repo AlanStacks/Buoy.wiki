@@ -1,5 +1,7 @@
 The governance proxy is the controller of the Buoy smart pool. It handles voting for both ERC-20 and ERC-721 tokens. All voting takes place over a 3 day period with 24 hours reserved between each new proposal. This means there can be several active proposals going concurrently, but each proposal has a 24 hour period which allows users to withdraw their delegations and revote before the next one ends. This allows a motivated user to vote on every proposal with all their Buoy should they feel so inclined, or if a series of very important proposals were to arise. 
 
+**Useful Functions**
+
 `castVoteERC20`
 
 Allows you to vote with Buoy. Must include the ID for an active proposition, the vote you want to cast (0 for no, 1 for yes), and the amount of Buoy to allocate measured in wei. The contract holds the delegated tokens for you until the vote has ended
