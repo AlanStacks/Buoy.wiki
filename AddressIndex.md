@@ -1,6 +1,6 @@
 The address index is where all the relevant contract addresses are stored. Keeping them all in one place simplifies things for both users and programmers, and can be checked at any time for up to the block information on which contracts are being used.
 
-Current Contract Addresses (liable to change)
+Current Contract Addresses (liable to change, all testnet contracts are deployed on the Kovan network)
 
     Balancer Pool:
 
