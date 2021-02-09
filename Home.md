@@ -7,4 +7,4 @@ All testnet contracts are deployed on the Kovan network
 
 **Recent Changes:**
 
-Feb. 8th - Updated the governance proxy for better visibility, changed the way proposals are made/unmade active, and fixed the method to upgrade the governance proxy
+Feb. 8th - Updated the governance proxy for better visibility, changed the way proposals are made/unmade active, and fixed the method to upgrade the governance proxy, added events for new proposals, voted proposals, and purged proposals
