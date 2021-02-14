@@ -4,23 +4,27 @@ Current Contract Addresses (liable to change, all testnet contracts are deployed
 
     Balancer Pool:
 
-    address: 0xe5f7c11e3CEC0Df62222F9CAa5fb41d6B0Ac7Cef
+    address: 0x25Eb5bF58fD6569E4a598Dc55a73b91e89568924
+
+    Smart Pool:
+
+    address: 0x59AEe5B35A392Fa84Df5a9E7E718D08d88e82833
 
     Uniswap Pool:
 
-    address: 0x73e3E7AD1Fb81beE79f23B5023DD1bD08540bcbd
+    address: 0x2f7dA27B69f65F5185aB8F1a851e9B9C8276e50c
 
     Buoy ERC-20:
 
-    address: 0x6c31D6C259E4cDd08b1E3E8eEf70371929245caA
+    address: 0x49f7E8cbc23dDE734f231eCFf16DbD3bC0da88C4
 
     xBuoy ERC-721:
 
-    address: 0x7Bc99EA0B2A2f9A4a2c8507a1D3Ae35A7681Ef02
+    address: 0x2C120c99F41BDA1F23CB49Ce7549b4fdCa0CDEE4
 
     Governance Proxy:
 
-    address: 0x7bbFc22D61892b1f8De31A87a6eeCd9F19eF16b2
+    address:  0x7b9D0Fd52ed35A2BC122B71970253127bC2aeD07
 
     Liquidity Mine:
 
