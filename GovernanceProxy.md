@@ -18,45 +18,43 @@ If none of your tokens are allocated to an active vote, you can use this to with
 
 
 `newProposal`
-Used to submit a new proposal to be voted on. There is a minimum delegation needed in order to submit a new proposal, ensuring that only Buoy holders can create or vote on proposals. The amount needed for proposal delegation can be adjusted via vote. As of now, there are 14 types proposals which can be submitted. The input for proposals are as follows:
+Used to submit a new proposal to be voted on. There is a minimum delegation needed in order to submit a new proposal, ensuring that only Buoy holders can create or vote on proposals. The amount needed for proposal delegation can be adjusted via vote. As of now, there are 13 types proposals which can be submitted. The input for proposals are as follows:
 
-`newProposal(uint kind, uint _value1, uint _value2, address _address1, bool _bool1, uint[] calldata _array1)`
+`newProposal(uint kind, uint uints [], address addresses [], bool bools [])`
 
-While each of these values needs to be passed in, only the ones corresponding to the proposal type will be used. For example, proposal type 1 is for changing the minimum proposal delegation, and so only needs one uint. This means only the variables of "kind" and "_value1" will be used. since none of the other inputs matter, a proposal to change the proposal delegation to 1 Buoy token would look like this: 
+While each of the arrays needs to be passed in, only the ones corresponding to the proposal type will be used. For example, proposal type 1 is for changing the minimum proposal delegation, and so only needs one uint. This means only the variables of "kind" and the first value of "uints" will be used. since none of the other inputs matter, a proposal to change the proposal delegation to 1 Buoy token would look like this: 
 
-`(1, 1000000000000000000, 0, 0x0000000000000000000000000000000000000000, false, [0,0])`
+`(1, [1000000000000000000], [0x0000000000000000000000000000000000000000], [false])`
 
-since only the first two values are used upon enacting, the values used would be the proposal type `(1)` and the first uint `(1000000000000000000)`. Any other values can be left as their default values
+The only values used would be the proposal type `1` and the first uint `1000000000000000000`. Any other values can be left as their default values as they will not be used.
 
 A full list of proposal types currently available are as follows
 
-* type 1 - change minimum delegation needed to make a proposal; (kind, value1)
+* type 1 - change minimum delegation needed to make a proposal; (kind, uints[])
 
-* type 2 - change the swap fee for the smart pool; (kind, value1)
+* type 2 - change the swap fee for the smart pool; (kind, uints[])
 
-* type 3 - change the Buoy ERC-20; (kind, address1)
+* type 3 - change the Liquidity Mine; (kind, addresses[])
 
-* type 4 - change the Buoy ERC-721; (kind, address1) 
+* type 4 - change the Balancer Smartpool; (kind, addresses[]) 
 
-* type 5 - change the Balancer Smartpool; (kind, address1) 
+* type 5 - change the owner of the Balancer Smartpool; (kind, addresses[])
 
-* type 6 - change the owner of the Balancer Smartpool; (kind, address1)
+* type 6 - de or re activate staking; (kind, bool[])
 
-* type 7 - de or re activate staking; (kind, bool1)
+* type 7 - de or re activate trades in the Smartpool; (kind, bools[])
 
-* type 8 - de or re activate trades in the Smartpool; (kind, bool1)
+* type 8 - change the staking max for each period; (kind, uints[])
 
-* type 9 - change the staking max for each period; (kind, array1)
+* type 9 - change the share given by each period; (kind, uints[])
 
-* type 10 - change the share given by each period; (kind, array1)
+* type 10 - change the weights of each token; (kind, uints[])
 
-* type 11 - change the weights of each token; (kind array1)
+* type 11 - add a new token to the pool; (kind, uints[], addresses[])
 
-* type 12 - add a new token to the pool; (kind, value1, value2, address1)
-
-* type 13 - remove the pool; (kind, address1)
+* type 12 - remove token from the pool; (kind, addresses[])
 
 
 `endVote`
 
-If there is a proposal which has already been voted on, this can be used to push those changes into the contract. Each proposal must be ended regardless of outcome.
+If there is a proposal which has already been voted on, this can be used to push those changes into the contract. If proposals cannot be enacted due to errors, there is a time released purge function which will allow that proposal to be discarded.
