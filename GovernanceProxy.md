@@ -22,11 +22,11 @@ Used to submit a new proposal to be voted on. There is a minimum delegation need
 
 `newProposal(uint kind, uint uints [], address addresses [], bool bools [])`
 
-While each of the arrays needs to be passed in, only the ones corresponding to the proposal type will be used. For example, proposal type 1 is for changing the minimum proposal delegation, and so only needs one uint. This means only the variables of "kind" and the first value of "uints" will be used. since none of the other inputs matter, a proposal to change the proposal delegation to 1 Buoy token would look like this: 
+While each of the arrays needs to be passed in, only the ones corresponding to the proposal type will be used. For example, proposal type 1 is for changing the minimum proposal delegation, and so only needs one uint. This means only the variables of "kind" and the first value of "uints" will be used. Since none of the other inputs for this proposal type matter, they can be left as empty arrays. A proposal to change the proposal delegation to 1 Buoy token would look like this: 
 
-`(1, [1000000000000000000], [0x0000000000000000000000000000000000000000], [false])`
+`(1, [1000000000000000000], [], [])`
 
-The only values used would be the proposal type `1` and the first uint `1000000000000000000`. Any other values can be left as their default values as they will not be used.
+The only values used would be the proposal type `1` and the first uint `1000000000000000000`. Any other values can be left as empty arrays.
 
 A full list of proposal types currently available are as follows
 
