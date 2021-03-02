@@ -6,6 +6,11 @@ All testnet contracts are deployed on the Kovan network
 
 
 **Recent Changes:**
+
+March 1st - Liquidity Mine reworked to allow daily withdrawals, still needs a lot of testing
+
+Feb. 18th - Fixed the all proposals but add/remove which need a more creative fix
+
 Feb. 13th - Reworked proposals to use arrays for input in order to reduce the number of arguments, fixed bug when switching governance proxy, automated the approval of proposals to expedite testing
 
 Feb. 10th - Fixed bug in making proposals, governance proxy should now be fully upgradable without replacing any other contracts
