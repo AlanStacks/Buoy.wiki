@@ -7,7 +7,13 @@ All testnet contracts are deployed on the Kovan network
 
 **Recent Changes:**
 
-March 1st - Liquidity Mine reworked to allow daily withdrawals, still needs a lot of testing
+March 5th - NFT voting working, still needs work to properly allow ERC-721s to be delegated
+
+March 1st - Liquidity Mine tentatively finished, still needs a lot of testing
+
+Feb. 28th - Continued reworking staking to allow daily withdrawals
+
+Feb. 25th - Reworked the staking system to properly calculate rewards
 
 Feb. 18th - Fixed the all proposals but add/remove which need a more creative fix
 
